@@ -126,7 +126,7 @@
 			<groupId>com.fasterxml.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
 			<!-- Force the version to 2.20.1 to ensure the compatibility with old projects -->
-			<version>2.20.1</version>
+			<version>2.21.7</version>
 			<scope>test</scope>
 		</dependency>
 
